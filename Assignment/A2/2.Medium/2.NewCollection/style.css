@@ -32,7 +32,7 @@ header {
   align-items: center;
   justify-content: center;
   height: 200px;
-  /* border: 1px solid red; */
+  border: 1px solid red;
 }
 
 .navbar {
@@ -122,4 +122,90 @@ header {
 
 .filter > i {
   color: white;
+}
+
+/* main style */
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  align-items: center;
+  justify-content: center;
+}
+
+.upper-section {
+  display: flex;
+  width: 95%;
+  height: 400px;
+}
+
+.first-box {
+  display: flex;
+  border: 1px solid red;
+  width: 40%;
+  position: relative;
+}
+
+.first-box-product-details {
+  position: absolute;
+  right: 30px;
+  top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.first-box-logo {
+  font-size: 40px;
+}
+
+.first-box-details {
+  display: flex;
+  gap: 15px;
+}
+
+.right-arrow {
+  display: flex;
+  height: 50px;
+  width: 50px;
+  background: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid gray;
+  border-radius: 50%;
+}
+
+.right-arrow > i {
+  font-size: 25px;
+}
+
+.add-to-cart {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-to-cart p:first-child {
+  font-size: 12px;
+}
+
+.add-to-cart p:nth-child(2) {
+  font-size: 23px;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  width: 15%;
+}
+
+.image-container {
+  height: 70%;
+  width: 100%;
+}
+
+.image-container > img {
+  height: 100%;
 }
